@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋 I'm Nagesh Kadam
 
-<!--
-**Nagesh-Qa-Automation/Nagesh-Qa-Automation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Automation Engineer
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Passionate about Software Testing
+- Manual & Automation Testing
+- Playwright with javaScript
+- Bug Reporting
+
+---
+
+## 🛠 Skills
+
+- Manual Testing
+- Playwright
+- JavaScript
+- GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Performance Testing
+- Advanced Playwright
+
+---
+
+## 📫 Reach Me
+
+📧 Email:
+nkadam8080@gmail.com
+
+🔗 LinkedIn:
+[https://www.linkedin.com/in/nagesh-kadam-715295369/]
