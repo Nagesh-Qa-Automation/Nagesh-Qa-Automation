@@ -6,7 +6,7 @@
 
 - Passionate about Software Testing
 - Manual & Automation Testing
-- Playwright with javaScript
+- Playwright with javaScript/typescript
 - Bug Reporting
 
 ---
@@ -14,15 +14,18 @@
 ## 🛠 Skills
 
 - Manual Testing
+- Automation Testing (Playwright)
 - Playwright
 - JavaScript
+- TypeScript
 - GitHub
+- mySql(basic)
 
 ---
 
 ## 📚 Currently Learning
 
-- Performance Testing
+- API Testing
 - Advanced Playwright
 
 ---
@@ -30,7 +33,7 @@
 ## 📫 Reach Me
 
 📧 Email:
-nkadam8080@gmail.com
+nk1718695@gmail.com
 
 🔗 LinkedIn:
 [https://www.linkedin.com/in/nagesh-kadam-715295369/]
